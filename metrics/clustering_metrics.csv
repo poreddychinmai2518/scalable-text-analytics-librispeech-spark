@@ -1,0 +1,7 @@
+model,k_or_topics,silhouette,distance,extra_metric_name,extra_metric_value
+KMeans_TFIDF,5,0.00013288846830902766,squaredEuclidean,WSSSE,5090639.315971881
+KMeans_TFIDF,10,0.11295157640901067,squaredEuclidean,WSSSE,5085040.4816973545
+KMeans_PCA30,5,NA,squaredEuclidean,WSSSE,9354.339283951733
+KMeans_PCA30,10,NA,squaredEuclidean,WSSSE,7651.675380986676
+LDA,10,NA,NA,logPerplexity,13.928553514320013
+LDA,20,NA,NA,logPerplexity,21.45608844766469
